@@ -43,7 +43,7 @@
 - [[Mandarin - Review Packet]]
 - [[Mandarin - Vocabulary Reference 1]]
 - [[Mandarin - Vocabulary Reference]]
-- [[Mandarin Travel Study Guide.pdf]]
 - [[Mandarin funny links.]]
+- [[Mandarin Travel Study Guide.pdf]]
 - [[Mandarin.canvas|Mandarin Canvas]]
 - [[Short List]]
