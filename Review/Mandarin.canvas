@@ -1,0 +1,12 @@
+{
+	"nodes":[
+		{"id":"b5fd16cdfc03e1da","type":"file","file":"Mandarin/Raw Notes/Lesson 1.md","x":-1205,"y":-630,"width":400,"height":400},
+		{"id":"0278bf0ceed6ccc0","type":"file","file":"Mandarin/Raw Notes/Lesson 2.md","x":-1205,"y":-160,"width":400,"height":400},
+		{"id":"bbb66a890517362b","type":"file","file":"Mandarin/Raw Notes/Lesson 3.md","x":-1205,"y":320,"width":400,"height":400},
+		{"id":"ed6891a58bf4ee60","type":"file","file":"Mandarin/Raw Notes/Lesson 4.md","x":-1205,"y":800,"width":400,"height":400},
+		{"id":"0d17889a59820e3a","type":"file","file":"Mandarin/Raw Notes/Lesson 5.md","x":-1205,"y":1280,"width":400,"height":400},
+		{"id":"3f0d7320d80a4615","type":"file","file":"Mandarin/Review/Mandarin - Review Packet.md","x":-440,"y":320,"width":400,"height":400},
+		{"id":"04d1b648b944c1e7","type":"file","file":"Mandarin/Review/Mandarin - Master Vocab List 2.md","x":240,"y":-430,"width":1160,"height":1560}
+	],
+	"edges":[]
+}
