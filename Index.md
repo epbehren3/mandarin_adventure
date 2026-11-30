@@ -31,6 +31,7 @@
 - [[Mandarin - B2A Lesson 95]]
 - [[Mandarin - B2A Lesson 104]]
 - [[Mandarin - B2A Lesson 107]]
+- [[Mandarin - B2B Lesson 14]]
 - [[Mandarin - Lesson 2026-10-12]]
 - [[Mandarin - Position Words and V-Cheng]]
 
@@ -40,6 +41,7 @@
 - [[Mandarin - Master Study Booklet]]
 - [[Mandarin - Master Vocab List 2]]
 - [[Mandarin - Quick Prep Sheet 10-05-2026]]
+- [[Mandarin - Quiz Review Packet 11-23-2026]]
 - [[Mandarin - Review Packet]]
 - [[Mandarin - Vocabulary Reference 1]]
 - [[Mandarin - Vocabulary Reference]]
