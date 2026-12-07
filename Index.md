@@ -32,6 +32,9 @@
 - [[Mandarin - B2A Lesson 104]]
 - [[Mandarin - B2A Lesson 107]]
 - [[Mandarin - B2B Lesson 14]]
+- [[Mandarin - B2B Lesson 36]]
+- [[Mandarin - B2B Lesson 46]]
+- [[Mandarin - B2B Lesson 59]]
 - [[Mandarin - Lesson 2026-10-12]]
 - [[Mandarin - Position Words and V-Cheng]]
 
